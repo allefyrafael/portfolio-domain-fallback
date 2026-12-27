@@ -1,0 +1,16 @@
+name: Disponibilidade das páginas públicas
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "27 2,8,14,20 * * *"
+permissions:
+  contents: read
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: node scripts/disponibilidade.mjs
