@@ -12,6 +12,8 @@ O resultado cobre os arquivos baixados. Para testar interações, use o teste de
 navegador do projeto de origem. Para rodar a verificação HTTP localmente, use
 `node scripts/disponibilidade.mjs` com Node 22 ou mais recente.
 
+[Resultado da verificação em produção em 27/12/2026](./verificacoes/2026-12-27.md).
+
 ## Página alternativa em main
 
 Cópia isolada da página pública de `allefyrafael.github.io`, destinada ao domínio
