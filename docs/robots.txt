@@ -1,0 +1,7 @@
+User-Agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api/
+
+Host: https://allefyrafael.codes
+Sitemap: https://allefyrafael.codes/sitemap.xml

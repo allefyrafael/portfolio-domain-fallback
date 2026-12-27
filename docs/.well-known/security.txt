@@ -1,0 +1,4 @@
+Contact: mailto:allefy.data@gmail.com
+Expires: 2027-11-14T00:00:00.000Z
+Preferred-Languages: pt, en, es
+Canonical: https://allefyrafael.codes/.well-known/security.txt
