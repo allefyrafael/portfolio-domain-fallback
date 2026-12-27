@@ -11,11 +11,12 @@ const translations = {
     dropTitle: 'Evasão escolar no DF', dropDescription: 'Análise da PDAD 2024 em cinco regiões do DF. O painel compara territórios e explica uma regressão logística, incluindo intervalos de confiança e limites.',
     habitaDescription: 'Estimador de preços de imóveis treinado em 13 mil imóveis de Bangalore. A previsão roda no navegador; o projeto venceu o Hackathon InovaTI Series 3.',
     fashionDescription: 'Painel sobre 1.407 produtos de moda: preços, marcas, avaliações, cinco gráficos e um Random Forest que estima preços no navegador.',
-    focaiDescription: 'Aplicativo de finanças pessoais com login Google, fluxo de caixa, metas, dívidas e gráficos. A hospedagem está em recuperação; os dados permanecem preservados.',
-    tagGame: 'Jogo', tagRegression: 'Regressão', openProject: 'Abrir projeto ↗', maintenance: 'Temporariamente indisponível',
+    focaiCategory: '05 / FINANÇAS PESSOAIS',
+    focaiDescription: 'Entre com o Google para registrar receitas e despesas, acompanhar dívidas e ver nos gráficos quanto falta para atingir suas metas.',
+    tagGame: 'Jogo', tagRegression: 'Regressão', openProject: 'Abrir projeto ↗',
     contactEyebrow: 'VAMOS CONVERSAR', contactTitle: 'Uma boa pergunta começa uma boa análise.',
     contactIntro: 'Para projetos, oportunidades ou uma conversa sobre dados e IA, fale comigo pelos canais abaixo.',
-    footer: 'Versão de contingência · Última atualização: 17/12/2026'
+    footer: 'Versão de contingência · 27/12/2026'
   },
   en: {
     navProjects: 'Projects', navContact: 'Contact', eyebrow: 'Data science · AI · engineering',
@@ -29,11 +30,12 @@ const translations = {
     dropTitle: "School dropout in Brazil's Federal District", dropDescription: 'An analysis of PDAD 2024 across five Federal District regions. The dashboard compares territories and explains logistic regression, including confidence intervals and limitations.',
     habitaDescription: 'A house price estimator trained on 13,000 Bangalore properties. Prediction runs in the browser; the project won first place at the InovaTI Series 3 Hackathon.',
     fashionDescription: 'A dashboard about 1,407 fashion products: prices, brands, ratings, five charts and a Random Forest that estimates prices in the browser.',
-    focaiDescription: 'A personal finance app with Google sign-in, cash flow, goals, debts and charts. Hosting is being restored; the data is preserved.',
-    tagGame: 'Game', tagRegression: 'Regression', openProject: 'Open project ↗', maintenance: 'Temporarily unavailable',
+    focaiCategory: '05 / PERSONAL FINANCE',
+    focaiDescription: 'Sign in with Google to record income and expenses, track debt and see how close you are to your savings goals in the charts.',
+    tagGame: 'Game', tagRegression: 'Regression', openProject: 'Open project ↗',
     contactEyebrow: "LET'S TALK", contactTitle: 'A good question starts a good analysis.',
     contactIntro: 'For projects, opportunities or a conversation about data and AI, reach me through the channels below.',
-    footer: 'Contingency page · Last updated: 17 Dec 2026'
+    footer: 'Contingency page · 27 Dec 2026'
   },
   es: {
     navProjects: 'Proyectos', navContact: 'Contacto', eyebrow: 'Ciencia de datos · IA · ingeniería',
@@ -47,11 +49,12 @@ const translations = {
     dropTitle: 'Abandono escolar en el DF', dropDescription: 'Análisis de la PDAD 2024 en cinco regiones del Distrito Federal. El panel compara territorios y explica una regresión logística, con intervalos de confianza y límites.',
     habitaDescription: 'Estimador de precios de viviendas entrenado con 13 mil inmuebles de Bangalore. La predicción se ejecuta en el navegador; el proyecto ganó el Hackathon InovaTI Series 3.',
     fashionDescription: 'Panel sobre 1.407 productos de moda: precios, marcas, calificaciones, cinco gráficos y un Random Forest que estima precios en el navegador.',
-    focaiDescription: 'Aplicación de finanzas personales con acceso Google, flujo de caja, metas, deudas y gráficos. Se está recuperando el alojamiento; los datos están preservados.',
-    tagGame: 'Juego', tagRegression: 'Regresión', openProject: 'Abrir proyecto ↗', maintenance: 'Temporalmente no disponible',
+    focaiCategory: '05 / FINANZAS PERSONALES',
+    focaiDescription: 'Inicia sesión con Google para registrar ingresos y gastos, controlar tus deudas y ver en los gráficos cuánto te falta para alcanzar tus metas de ahorro.',
+    tagGame: 'Juego', tagRegression: 'Regresión', openProject: 'Abrir proyecto ↗',
     contactEyebrow: 'HABLEMOS', contactTitle: 'Una buena pregunta inicia un buen análisis.',
     contactIntro: 'Para proyectos, oportunidades o una conversación sobre datos e IA, contáctame por los canales de abajo.',
-    footer: 'Versión de contingencia · Última actualización: 17/12/2026'
+    footer: 'Versión de contingencia · 27/12/2026'
   }
 };
 
