@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071519">
+  <meta name="description" content="Allefy Rafael: ciência de dados, inteligência artificial e projetos interativos.">
+  <title>Allefy Rafael | Dados e IA</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Pular para o conteúdo</a>
+  <header class="topbar">
+    <a class="brand" href="#main" aria-label="Allefy Rafael, início"><span class="brand-mark">A<span>.</span></span><span>Allefy Rafael</span></a>
+    <nav aria-label="Navegação principal">
+      <a href="#projetos" data-i18n="navProjects">Projetos</a>
+      <a href="#contato" data-i18n="navContact">Contato</a>
+    </nav>
+    <div class="languages" role="group" aria-label="Idioma">
+      <button type="button" data-lang="pt" aria-pressed="true">PT</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" data-lang="es" aria-pressed="false">ES</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse" aria-hidden="true"></span><span data-i18n="eyebrow">Ciência de dados · IA · engenharia</span></p>
+        <h1 id="hero-title"><span data-i18n="heroLead">Dados que ajudam a</span><br><span class="accent" data-i18n="heroAccent">entender e decidir.</span></h1>
+        <p class="intro" data-i18n="intro">Sou SRE Júnior na INSI, alocado no Sicoob, e estudante de Ciência da Computação. Desenvolvo soluções de inteligência artificial, engenharia de dados e automação para apoiar decisões.</p>
+        <div class="actions">
+          <a class="button primary" href="#projetos" data-i18n="explore">Explorar projetos</a>
+          <a class="button secondary" href="Allefy-Rafael-CV.pdf" download data-i18n="resume">Baixar currículo</a>
+        </div>
+        <p class="availability" data-i18n="notice">Esta é a versão de contingência do portfólio. Os projetos abaixo continuam acessíveis enquanto a hospedagem principal é restabelecida.</p>
+      </div>
+      <div class="portrait-wrap">
+        <div class="portrait-frame"><img src="portrait.webp" width="680" height="680" alt="Retrato de Allefy Rafael" fetchpriority="high"></div>
+        <div class="portrait-label"><span class="small">ALLEFY RAFAEL</span><strong data-i18n="portraitRole">SRE Júnior · Ciência de Dados</strong></div>
+      </div>
+    </section>
+
+    <section class="work shell" id="projetos" aria-labelledby="work-title">
+      <div class="section-heading"><p class="eyebrow" data-i18n="workEyebrow">PORTFÓLIO SELECIONADO</p><h2 id="work-title" data-i18n="workTitle">Projetos para explorar</h2><p data-i18n="workIntro">Aplicações publicadas e estudos com dados reais, modelos explicados e interações no navegador.</p></div>
+      <div class="project-grid">
+        <article class="project featured"><div class="project-number">01 / VISÃO COMPUTACIONAL</div><h3 data-i18n="duelTitle">Duelo de Gestos</h3><p data-i18n="duelDescription">Jogo criado para apresentar visão computacional a estudantes do ensino médio. Dois jogadores disputam rodadas usando gestos reconhecidos com MediaPipe.</p><div class="tags"><span>MediaPipe</span><span data-i18n="tagGame">Jogo</span></div><a href="https://allefyrafael.github.io/MotionDuel-pages/" data-i18n="openProject">Abrir projeto ↗</a></article>
+        <article class="project"><div class="project-number">02 / CIÊNCIA DE DADOS</div><h3 data-i18n="dropTitle">Evasão escolar no DF</h3><p data-i18n="dropDescription">Análise da PDAD 2024 em cinco regiões do DF. O painel compara territórios e explica uma regressão logística, incluindo intervalos de confiança e limites.</p><div class="tags"><span>PDAD 2024</span><span data-i18n="tagRegression">Regressão</span></div><a href="https://allefyrafael.github.io/analise_evasao_zero/" data-i18n="openProject">Abrir projeto ↗</a></article>
+        <article class="project"><div class="project-number">03 / MACHINE LEARNING</div><h3>HabitaAI</h3><p data-i18n="habitaDescription">Estimador de preços de imóveis treinado em 13 mil imóveis de Bangalore. A previsão roda no navegador; o projeto venceu o Hackathon InovaTI Series 3.</p><div class="tags"><span>Python</span><span>Regressão linear</span></div><a href="https://allefyrafael.github.io/HabitaAI/" data-i18n="openProject">Abrir projeto ↗</a></article>
+        <article class="project"><div class="project-number">04 / VISUALIZAÇÃO</div><h3>Moda em Dados</h3><p data-i18n="fashionDescription">Painel sobre 1.407 produtos de moda: preços, marcas, avaliações, cinco gráficos e um Random Forest que estima preços no navegador.</p><div class="tags"><span>Plotly</span><span>Random Forest</span></div><a href="https://allefyrafael.github.io/VisualizacaoDeDadosModa/" data-i18n="openProject">Abrir projeto ↗</a></article>
+        <article class="project maintenance"><div class="project-number">05 / PRODUTO</div><h3>FocAI</h3><p data-i18n="focaiDescription">Aplicativo de finanças pessoais com login Google, fluxo de caixa, metas, dívidas e gráficos. A hospedagem está em recuperação; os dados permanecem preservados.</p><div class="tags"><span>Next.js</span><span>Firebase</span></div><span class="maintenance-label" data-i18n="maintenance">Temporariamente indisponível</span></article>
+      </div>
+    </section>
+
+    <section class="contact shell" id="contato" aria-labelledby="contact-title"><div><p class="eyebrow" data-i18n="contactEyebrow">VAMOS CONVERSAR</p><h2 id="contact-title" data-i18n="contactTitle">Uma boa pergunta começa uma boa análise.</h2><p data-i18n="contactIntro">Para projetos, oportunidades ou uma conversa sobre dados e IA, fale comigo pelos canais abaixo.</p></div><div class="contact-links"><a href="mailto:allefy.data@gmail.com">allefy.data@gmail.com ↗</a><a href="https://www.linkedin.com/in/allefyrafael/">LinkedIn ↗</a><a href="https://github.com/allefyrafael">GitHub ↗</a></div></section>
+  </main>
+  <footer class="shell"><span>© 2026 Allefy Rafael</span><span data-i18n="footer">Versão de contingência · Última atualização: 17/12/2026</span></footer>
+</body>
+</html>
