@@ -1,0 +1,620 @@
+{
+  "date": "2026-12-29",
+  "browser": "159.0.8154.113",
+  "media": {
+    "previous": [
+      {
+        "width": 390,
+        "path": "/#portfolio-projetos",
+        "reducedMotion": false,
+        "videos": 3,
+        "videoBytes": 1533240,
+        "covers": 3,
+        "coverBytes": 111401,
+        "autoplay": 1,
+        "overflow": 0,
+        "errors": 0
+      },
+      {
+        "width": 1280,
+        "path": "/#portfolio-projetos",
+        "reducedMotion": false,
+        "videos": 3,
+        "videoBytes": 1533240,
+        "covers": 3,
+        "coverBytes": 111401,
+        "autoplay": 3,
+        "overflow": 0,
+        "errors": 0
+      },
+      {
+        "width": 390,
+        "path": "/",
+        "reducedMotion": false,
+        "videos": 0,
+        "videoBytes": 0,
+        "covers": 0,
+        "coverBytes": 0,
+        "autoplay": 0,
+        "overflow": 0,
+        "errors": 0
+      },
+      {
+        "width": 1280,
+        "path": "/",
+        "reducedMotion": false,
+        "videos": 0,
+        "videoBytes": 0,
+        "covers": 0,
+        "coverBytes": 0,
+        "autoplay": 0,
+        "overflow": 0,
+        "errors": 0
+      },
+      {
+        "width": 390,
+        "path": "/#portfolio-projetos",
+        "reducedMotion": true,
+        "videos": 3,
+        "videoBytes": 1533240,
+        "covers": 3,
+        "coverBytes": 111401,
+        "autoplay": 1,
+        "overflow": 0,
+        "errors": 0
+      },
+      {
+        "width": 1280,
+        "path": "/#portfolio-projetos",
+        "reducedMotion": true,
+        "videos": 3,
+        "videoBytes": 1533240,
+        "covers": 3,
+        "coverBytes": 111401,
+        "autoplay": 3,
+        "overflow": 0,
+        "errors": 0
+      },
+      {
+        "width": 390,
+        "path": "/",
+        "reducedMotion": true,
+        "videos": 0,
+        "videoBytes": 0,
+        "covers": 0,
+        "coverBytes": 0,
+        "autoplay": 0,
+        "overflow": 0,
+        "errors": 0
+      },
+      {
+        "width": 1280,
+        "path": "/",
+        "reducedMotion": true,
+        "videos": 0,
+        "videoBytes": 0,
+        "covers": 0,
+        "coverBytes": 0,
+        "autoplay": 0,
+        "overflow": 0,
+        "errors": 0
+      }
+    ],
+    "published": [
+      {
+        "width": 390,
+        "path": "/#portfolio-projetos",
+        "reducedMotion": false,
+        "videos": 0,
+        "videoBytes": 0,
+        "covers": 3,
+        "coverBytes": 134924,
+        "autoplay": 0,
+        "overflow": 0,
+        "errors": 0
+      },
+      {
+        "width": 1280,
+        "path": "/#portfolio-projetos",
+        "reducedMotion": false,
+        "videos": 0,
+        "videoBytes": 0,
+        "covers": 5,
+        "coverBytes": 173752,
+        "autoplay": 0,
+        "overflow": 0,
+        "errors": 0
+      },
+      {
+        "width": 390,
+        "path": "/",
+        "reducedMotion": false,
+        "videos": 0,
+        "videoBytes": 0,
+        "covers": 0,
+        "coverBytes": 0,
+        "autoplay": 0,
+        "overflow": 0,
+        "errors": 0
+      },
+      {
+        "width": 1280,
+        "path": "/",
+        "reducedMotion": false,
+        "videos": 0,
+        "videoBytes": 0,
+        "covers": 0,
+        "coverBytes": 0,
+        "autoplay": 0,
+        "overflow": 0,
+        "errors": 0
+      },
+      {
+        "width": 390,
+        "path": "/#portfolio-projetos",
+        "reducedMotion": true,
+        "videos": 0,
+        "videoBytes": 0,
+        "covers": 4,
+        "coverBytes": 170808,
+        "autoplay": 0,
+        "overflow": 0,
+        "errors": 0
+      },
+      {
+        "width": 1280,
+        "path": "/#portfolio-projetos",
+        "reducedMotion": true,
+        "videos": 0,
+        "videoBytes": 0,
+        "covers": 5,
+        "coverBytes": 173752,
+        "autoplay": 0,
+        "overflow": 0,
+        "errors": 0
+      },
+      {
+        "width": 390,
+        "path": "/",
+        "reducedMotion": true,
+        "videos": 0,
+        "videoBytes": 0,
+        "covers": 0,
+        "coverBytes": 0,
+        "autoplay": 0,
+        "overflow": 0,
+        "errors": 0
+      },
+      {
+        "width": 1280,
+        "path": "/",
+        "reducedMotion": true,
+        "videos": 0,
+        "videoBytes": 0,
+        "covers": 0,
+        "coverBytes": 0,
+        "autoplay": 0,
+        "overflow": 0,
+        "errors": 0
+      }
+    ]
+  },
+  "previousHome": [
+    {
+      "sample": 0,
+      "type": "cold",
+      "ttfbMs": 673,
+      "loadMs": 1850,
+      "lcpMs": 1828,
+      "cls": 0.0009,
+      "bytes": 555939,
+      "requests": 24,
+      "overflow": 0,
+      "errorCount": 0
+    },
+    {
+      "sample": 0,
+      "type": "warm",
+      "ttfbMs": 82,
+      "loadMs": 265,
+      "lcpMs": 296,
+      "cls": 0,
+      "bytes": 300,
+      "requests": 24,
+      "overflow": 0,
+      "errorCount": 0
+    },
+    {
+      "sample": 1,
+      "type": "cold",
+      "ttfbMs": 209,
+      "loadMs": 784,
+      "lcpMs": 672,
+      "cls": 0,
+      "bytes": 555939,
+      "requests": 24,
+      "overflow": 0,
+      "errorCount": 0
+    },
+    {
+      "sample": 1,
+      "type": "warm",
+      "ttfbMs": 81,
+      "loadMs": 260,
+      "lcpMs": 292,
+      "cls": 0,
+      "bytes": 300,
+      "requests": 24,
+      "overflow": 0,
+      "errorCount": 0
+    },
+    {
+      "sample": 2,
+      "type": "cold",
+      "ttfbMs": 114,
+      "loadMs": 790,
+      "lcpMs": 672,
+      "cls": 0,
+      "bytes": 555939,
+      "requests": 24,
+      "overflow": 0,
+      "errorCount": 0
+    },
+    {
+      "sample": 2,
+      "type": "warm",
+      "ttfbMs": 82,
+      "loadMs": 297,
+      "lcpMs": 300,
+      "cls": 0,
+      "bytes": 300,
+      "requests": 24,
+      "overflow": 0,
+      "errorCount": 0
+    }
+  ],
+  "lab": {
+    "chrome": "159.0.8154.113",
+    "network": {
+      "latency": 80,
+      "downloadThroughput": 1400000,
+      "uploadThroughput": 600000
+    },
+    "cpu": 2,
+    "home": [
+      {
+        "sample": 1,
+        "cache": "cold",
+        "width": 390,
+        "ttfbMs": 412,
+        "lcpMs": 1592,
+        "cls": 0.0009,
+        "loadMs": 1618,
+        "bytes": 475941,
+        "overflow": 0
+      },
+      {
+        "sample": 1,
+        "cache": "warm",
+        "width": 390,
+        "ttfbMs": 148,
+        "lcpMs": 344,
+        "cls": 0,
+        "loadMs": 313,
+        "bytes": 300,
+        "overflow": 0
+      },
+      {
+        "sample": 2,
+        "cache": "cold",
+        "width": 390,
+        "ttfbMs": 127,
+        "lcpMs": 700,
+        "cls": 0,
+        "loadMs": 825,
+        "bytes": 557848,
+        "overflow": 0
+      },
+      {
+        "sample": 2,
+        "cache": "warm",
+        "width": 390,
+        "ttfbMs": 183,
+        "lcpMs": 392,
+        "cls": 0,
+        "loadMs": 361,
+        "bytes": 300,
+        "overflow": 0
+      },
+      {
+        "sample": 3,
+        "cache": "cold",
+        "width": 390,
+        "ttfbMs": 94,
+        "lcpMs": 680,
+        "cls": 0.0009,
+        "loadMs": 857,
+        "bytes": 557848,
+        "overflow": 0
+      },
+      {
+        "sample": 3,
+        "cache": "warm",
+        "width": 390,
+        "ttfbMs": 81,
+        "lcpMs": 268,
+        "cls": 0,
+        "loadMs": 263,
+        "bytes": 300,
+        "overflow": 0
+      }
+    ],
+    "projects": [
+      {
+        "lang": "pt",
+        "width": 360,
+        "touchToCardMs": 880,
+        "count": 5,
+        "overflow": 0
+      },
+      {
+        "lang": "en",
+        "width": 360,
+        "touchToCardMs": 691,
+        "count": 5,
+        "overflow": 0
+      },
+      {
+        "lang": "es",
+        "width": 360,
+        "touchToCardMs": 810,
+        "count": 5,
+        "overflow": 0
+      }
+    ]
+  },
+  "breakpoints": [
+    {
+      "lang": "pt/",
+      "w": 360,
+      "bad": [],
+      "cards": 5,
+      "overflow": 0,
+      "size": "15px",
+      "mp4": 0,
+      "errors": 0
+    },
+    {
+      "lang": "pt/",
+      "w": 768,
+      "bad": [],
+      "cards": 5,
+      "overflow": 0,
+      "size": "15px",
+      "mp4": 0,
+      "errors": 0
+    },
+    {
+      "lang": "pt/",
+      "w": 1024,
+      "bad": [],
+      "cards": 5,
+      "overflow": 0,
+      "size": "15px",
+      "mp4": 0,
+      "errors": 0
+    },
+    {
+      "lang": "pt/",
+      "w": 1440,
+      "bad": [],
+      "cards": 5,
+      "overflow": 0,
+      "size": "15px",
+      "mp4": 0,
+      "errors": 0
+    },
+    {
+      "lang": "pt/",
+      "w": 320,
+      "bad": [],
+      "cards": 5,
+      "overflow": 0,
+      "size": "30px",
+      "mp4": 0,
+      "errors": 0
+    },
+    {
+      "lang": "en/",
+      "w": 360,
+      "bad": [],
+      "cards": 5,
+      "overflow": 0,
+      "size": "15px",
+      "mp4": 0,
+      "errors": 0
+    },
+    {
+      "lang": "en/",
+      "w": 768,
+      "bad": [],
+      "cards": 5,
+      "overflow": 0,
+      "size": "15px",
+      "mp4": 0,
+      "errors": 0
+    },
+    {
+      "lang": "en/",
+      "w": 1024,
+      "bad": [],
+      "cards": 5,
+      "overflow": 0,
+      "size": "15px",
+      "mp4": 0,
+      "errors": 0
+    },
+    {
+      "lang": "en/",
+      "w": 1440,
+      "bad": [],
+      "cards": 5,
+      "overflow": 0,
+      "size": "15px",
+      "mp4": 0,
+      "errors": 0
+    },
+    {
+      "lang": "en/",
+      "w": 320,
+      "bad": [],
+      "cards": 5,
+      "overflow": 0,
+      "size": "30px",
+      "mp4": 0,
+      "errors": 0
+    },
+    {
+      "lang": "es/",
+      "w": 360,
+      "bad": [],
+      "cards": 5,
+      "overflow": 0,
+      "size": "15px",
+      "mp4": 0,
+      "errors": 0
+    },
+    {
+      "lang": "es/",
+      "w": 768,
+      "bad": [],
+      "cards": 5,
+      "overflow": 0,
+      "size": "15px",
+      "mp4": 0,
+      "errors": 0
+    },
+    {
+      "lang": "es/",
+      "w": 1024,
+      "bad": [],
+      "cards": 5,
+      "overflow": 0,
+      "size": "15px",
+      "mp4": 0,
+      "errors": 0
+    },
+    {
+      "lang": "es/",
+      "w": 1440,
+      "bad": [],
+      "cards": 5,
+      "overflow": 0,
+      "size": "15px",
+      "mp4": 0,
+      "errors": 0
+    },
+    {
+      "lang": "es/",
+      "w": 320,
+      "bad": [],
+      "cards": 5,
+      "overflow": 0,
+      "size": "30px",
+      "mp4": 0,
+      "errors": 0
+    }
+  ],
+  "pages": {
+    "pages": 23,
+    "checks": 506,
+    "requests": 967,
+    "blockedRoutes": 0,
+    "aborted": 9,
+    "navigationMs": [
+      {
+        "cache": "cold",
+        "width": 1280,
+        "ttfb": 78,
+        "dom": 304,
+        "load": 424,
+        "photo": 94,
+        "fcp": 352,
+        "photoPriority": "high"
+      },
+      {
+        "cache": "reload",
+        "width": 1280,
+        "ttfb": 16,
+        "dom": 49,
+        "load": 147,
+        "photo": 33,
+        "fcp": 200,
+        "photoPriority": "high"
+      },
+      {
+        "cache": "cold",
+        "width": 390,
+        "ttfb": 201,
+        "dom": 364,
+        "load": 431,
+        "photo": 217,
+        "fcp": 404,
+        "photoPriority": "high"
+      },
+      {
+        "cache": "reload",
+        "width": 390,
+        "ttfb": 148,
+        "dom": 165,
+        "load": 229,
+        "photo": 158,
+        "fcp": 268,
+        "photoPriority": "high"
+      }
+    ],
+    "external": [
+      {
+        "id": "evasao",
+        "status": 200
+      },
+      {
+        "id": "habitaai",
+        "status": 200
+      },
+      {
+        "id": "habitaai",
+        "status": 200
+      },
+      {
+        "id": "motionDuel",
+        "status": 200
+      },
+      {
+        "id": "focai",
+        "status": 200
+      },
+      {
+        "id": "moda",
+        "status": 200
+      }
+    ],
+    "chrome": "159.0.8154.113",
+    "failures": []
+  },
+  "focai": {
+    "monitorRootMs": 663,
+    "monitorLoginMs": 494,
+    "fromProjectMs": {
+      "pt": 1485,
+      "en": 1774,
+      "es": 2322
+    }
+  },
+  "cards": {
+    "total": 60,
+    "expandAndCollapse": 53,
+    "alreadyFit": 7,
+    "rootFont200Percent": 15
+  }
+}

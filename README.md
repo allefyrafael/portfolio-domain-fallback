@@ -19,6 +19,12 @@ executável em `CHROME_PATH`. Primeiro, instale as dependências com `npm ci --i
 
 - `node --test scripts/focai-login.test.mjs` usa cenários locais sem acessar o site.
 - `node scripts/disponibilidade.mjs` verifica os sites públicos e o login renderizado.
+- `node scripts/medir-publicacao.mjs` mede a página inicial e o toque em Projetos
+  no Chrome com rede e CPU limitadas. O JSON vai para a saída padrão. As capturas
+  dos cartões nos três idiomas ficam em `test-artifacts/`, fora do Git.
+  Para testar uma prévia, acrescente a origem local, por exemplo `http://127.0.0.1:4173/`.
+
+[Leitura dos cartões e vídeos sob demanda em 29/12/2026](./verificacoes/2026-12-29-cartoes.md)
 
 [Primeiro toque em Projetos e desempenho no celular em 28/12/2026](./verificacoes/2026-12-28-abas.md)
 
