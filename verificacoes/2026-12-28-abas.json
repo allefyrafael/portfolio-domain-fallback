@@ -1,0 +1,77 @@
+{
+  "pages": 23,
+  "checks": 506,
+  "requests": 974,
+  "blockedRoutes": 0,
+  "aborted": 8,
+  "navigationMs": [
+    {
+      "cache": "cold",
+      "width": 1280,
+      "ttfb": 116,
+      "dom": 598,
+      "load": 850,
+      "photo": 210,
+      "fcp": 688,
+      "photoPriority": "high"
+    },
+    {
+      "cache": "reload",
+      "width": 1280,
+      "ttfb": 50,
+      "dom": 114,
+      "load": 224,
+      "photo": 71,
+      "fcp": 280,
+      "photoPriority": "high"
+    },
+    {
+      "cache": "cold",
+      "width": 390,
+      "ttfb": 332,
+      "dom": 986,
+      "load": 1379,
+      "photo": 711,
+      "fcp": 1052,
+      "photoPriority": "high"
+    },
+    {
+      "cache": "reload",
+      "width": 390,
+      "ttfb": 50,
+      "dom": 137,
+      "load": 226,
+      "photo": 120,
+      "fcp": 288,
+      "photoPriority": "high"
+    }
+  ],
+  "external": [
+    {
+      "id": "moda",
+      "status": 200
+    },
+    {
+      "id": "motionDuel",
+      "status": 200
+    },
+    {
+      "id": "habitaai",
+      "status": 200
+    },
+    {
+      "id": "evasao",
+      "status": 200
+    },
+    {
+      "id": "focai",
+      "status": 200
+    },
+    {
+      "id": "habitaai",
+      "status": 200
+    }
+  ],
+  "chrome": "159.0.8154.113",
+  "failures": []
+}

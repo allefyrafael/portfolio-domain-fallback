@@ -20,6 +20,8 @@ executável em `CHROME_PATH`. Primeiro, instale as dependências com `npm ci --i
 - `node --test scripts/focai-login.test.mjs` usa cenários locais sem acessar o site.
 - `node scripts/disponibilidade.mjs` verifica os sites públicos e o login renderizado.
 
+[Primeiro toque em Projetos e desempenho no celular em 28/12/2026](./verificacoes/2026-12-28-abas.md)
+
 [Verificação após a volta do FocAI](./verificacoes/2026-12-27-focai.md) · [Primeira publicação de 27/12/2026](./verificacoes/2026-12-27.md).
 
 ## Página alternativa em main
