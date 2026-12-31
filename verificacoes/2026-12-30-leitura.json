@@ -1,0 +1,1135 @@
+{
+  "date": "2026-12-30",
+  "timeZone": "America/Sao_Paulo",
+  "portfolio": {
+    "revision": "e9dadef",
+    "previous": "7f73c3d",
+    "pages": {
+      "pages": 23,
+      "checks": 521,
+      "requests": 1004,
+      "blockedRoutes": 0,
+      "aborted": 6,
+      "navigationMs": [
+        {
+          "cache": "cold",
+          "width": 1280,
+          "ttfb": 19,
+          "dom": 256,
+          "load": 340,
+          "photo": 33,
+          "fcp": 304,
+          "photoPriority": "high"
+        },
+        {
+          "cache": "reload",
+          "width": 1280,
+          "ttfb": 8,
+          "dom": 24,
+          "load": 80,
+          "photo": 15,
+          "fcp": 104,
+          "photoPriority": "high"
+        },
+        {
+          "cache": "cold",
+          "width": 390,
+          "ttfb": 16,
+          "dom": 254,
+          "load": 350,
+          "photo": 34,
+          "fcp": 324,
+          "photoPriority": "high"
+        },
+        {
+          "cache": "reload",
+          "width": 390,
+          "ttfb": 5,
+          "dom": 29,
+          "load": 112,
+          "photo": 18,
+          "fcp": 156,
+          "photoPriority": "high"
+        }
+      ],
+      "external": [
+        {
+          "id": "motionDuel",
+          "status": 200
+        },
+        {
+          "id": "habitaai",
+          "status": 200
+        },
+        {
+          "id": "habitaai",
+          "status": 200
+        },
+        {
+          "id": "moda",
+          "status": 200
+        },
+        {
+          "id": "evasao",
+          "status": 200
+        },
+        {
+          "id": "focai",
+          "status": 200
+        }
+      ],
+      "chrome": "159.0.8154.113",
+      "failures": []
+    },
+    "headerOverflow": [
+      {
+        "language": "pt",
+        "width": 320,
+        "fontPercent": 100,
+        "beforePx": 0,
+        "afterPx": 0
+      },
+      {
+        "language": "pt",
+        "width": 360,
+        "fontPercent": 100,
+        "beforePx": 0,
+        "afterPx": 0
+      },
+      {
+        "language": "pt",
+        "width": 390,
+        "fontPercent": 100,
+        "beforePx": 0,
+        "afterPx": 0
+      },
+      {
+        "language": "pt",
+        "width": 768,
+        "fontPercent": 100,
+        "beforePx": 0,
+        "afterPx": 0
+      },
+      {
+        "language": "pt",
+        "width": 1024,
+        "fontPercent": 100,
+        "beforePx": 0,
+        "afterPx": 0
+      },
+      {
+        "language": "pt",
+        "width": 1280,
+        "fontPercent": 100,
+        "beforePx": 0,
+        "afterPx": 0
+      },
+      {
+        "language": "pt",
+        "width": 1440,
+        "fontPercent": 100,
+        "beforePx": 0,
+        "afterPx": 0
+      },
+      {
+        "language": "pt",
+        "width": 320,
+        "fontPercent": 200,
+        "beforePx": 78,
+        "afterPx": 0
+      },
+      {
+        "language": "pt",
+        "width": 360,
+        "fontPercent": 200,
+        "beforePx": 38,
+        "afterPx": 0
+      },
+      {
+        "language": "pt",
+        "width": 390,
+        "fontPercent": 200,
+        "beforePx": 56,
+        "afterPx": 0
+      },
+      {
+        "language": "pt",
+        "width": 768,
+        "fontPercent": 200,
+        "beforePx": 0,
+        "afterPx": 0
+      },
+      {
+        "language": "pt",
+        "width": 1024,
+        "fontPercent": 200,
+        "beforePx": 391,
+        "afterPx": 0
+      },
+      {
+        "language": "pt",
+        "width": 1280,
+        "fontPercent": 200,
+        "beforePx": 135,
+        "afterPx": 0
+      },
+      {
+        "language": "pt",
+        "width": 1440,
+        "fontPercent": 200,
+        "beforePx": 0,
+        "afterPx": 0
+      },
+      {
+        "language": "es",
+        "width": 320,
+        "fontPercent": 100,
+        "beforePx": 0,
+        "afterPx": 0
+      },
+      {
+        "language": "es",
+        "width": 360,
+        "fontPercent": 100,
+        "beforePx": 0,
+        "afterPx": 0
+      },
+      {
+        "language": "es",
+        "width": 390,
+        "fontPercent": 100,
+        "beforePx": 0,
+        "afterPx": 0
+      },
+      {
+        "language": "es",
+        "width": 768,
+        "fontPercent": 100,
+        "beforePx": 0,
+        "afterPx": 0
+      },
+      {
+        "language": "es",
+        "width": 1024,
+        "fontPercent": 100,
+        "beforePx": 0,
+        "afterPx": 0
+      },
+      {
+        "language": "es",
+        "width": 1280,
+        "fontPercent": 100,
+        "beforePx": 0,
+        "afterPx": 0
+      },
+      {
+        "language": "es",
+        "width": 1440,
+        "fontPercent": 100,
+        "beforePx": 0,
+        "afterPx": 0
+      },
+      {
+        "language": "es",
+        "width": 320,
+        "fontPercent": 200,
+        "beforePx": 78,
+        "afterPx": 0
+      },
+      {
+        "language": "es",
+        "width": 360,
+        "fontPercent": 200,
+        "beforePx": 38,
+        "afterPx": 0
+      },
+      {
+        "language": "es",
+        "width": 390,
+        "fontPercent": 200,
+        "beforePx": 56,
+        "afterPx": 0
+      },
+      {
+        "language": "es",
+        "width": 768,
+        "fontPercent": 200,
+        "beforePx": 0,
+        "afterPx": 0
+      },
+      {
+        "language": "es",
+        "width": 1024,
+        "fontPercent": 200,
+        "beforePx": 436,
+        "afterPx": 0
+      },
+      {
+        "language": "es",
+        "width": 1280,
+        "fontPercent": 200,
+        "beforePx": 180,
+        "afterPx": 0
+      },
+      {
+        "language": "es",
+        "width": 1440,
+        "fontPercent": 200,
+        "beforePx": 20,
+        "afterPx": 0
+      },
+      {
+        "language": "en",
+        "width": 320,
+        "fontPercent": 100,
+        "beforePx": 0,
+        "afterPx": 0
+      },
+      {
+        "language": "en",
+        "width": 360,
+        "fontPercent": 100,
+        "beforePx": 0,
+        "afterPx": 0
+      },
+      {
+        "language": "en",
+        "width": 390,
+        "fontPercent": 100,
+        "beforePx": 0,
+        "afterPx": 0
+      },
+      {
+        "language": "en",
+        "width": 768,
+        "fontPercent": 100,
+        "beforePx": 0,
+        "afterPx": 0
+      },
+      {
+        "language": "en",
+        "width": 1024,
+        "fontPercent": 100,
+        "beforePx": 0,
+        "afterPx": 0
+      },
+      {
+        "language": "en",
+        "width": 1280,
+        "fontPercent": 100,
+        "beforePx": 0,
+        "afterPx": 0
+      },
+      {
+        "language": "en",
+        "width": 1440,
+        "fontPercent": 100,
+        "beforePx": 0,
+        "afterPx": 0
+      },
+      {
+        "language": "en",
+        "width": 320,
+        "fontPercent": 200,
+        "beforePx": 78,
+        "afterPx": 0
+      },
+      {
+        "language": "en",
+        "width": 360,
+        "fontPercent": 200,
+        "beforePx": 38,
+        "afterPx": 0
+      },
+      {
+        "language": "en",
+        "width": 390,
+        "fontPercent": 200,
+        "beforePx": 56,
+        "afterPx": 0
+      },
+      {
+        "language": "en",
+        "width": 768,
+        "fontPercent": 200,
+        "beforePx": 0,
+        "afterPx": 0
+      },
+      {
+        "language": "en",
+        "width": 1024,
+        "fontPercent": 200,
+        "beforePx": 446,
+        "afterPx": 0
+      },
+      {
+        "language": "en",
+        "width": 1280,
+        "fontPercent": 200,
+        "beforePx": 190,
+        "afterPx": 0
+      },
+      {
+        "language": "en",
+        "width": 1440,
+        "fontPercent": 200,
+        "beforePx": 30,
+        "afterPx": 0
+      }
+    ],
+    "cases": {
+      "scenarios": 180,
+      "indicators": 720,
+      "tables": 72,
+      "errors": 0
+    },
+    "accessibility": {
+      "axe": [
+        {
+          "lang": "",
+          "width": 320,
+          "target": "nav:has(.site-nav-row)",
+          "passes": 13,
+          "incomplete": [
+            "color-contrast"
+          ],
+          "issues": []
+        },
+        {
+          "lang": "",
+          "width": 320,
+          "target": "#hero",
+          "passes": 13,
+          "incomplete": [
+            "color-contrast"
+          ],
+          "issues": []
+        },
+        {
+          "lang": "",
+          "width": 320,
+          "target": "#recommendations",
+          "passes": 17,
+          "incomplete": [
+            "color-contrast"
+          ],
+          "issues": []
+        },
+        {
+          "lang": "",
+          "width": 390,
+          "target": "nav:has(.site-nav-row)",
+          "passes": 13,
+          "incomplete": [
+            "color-contrast"
+          ],
+          "issues": []
+        },
+        {
+          "lang": "",
+          "width": 390,
+          "target": "#hero",
+          "passes": 13,
+          "incomplete": [
+            "color-contrast"
+          ],
+          "issues": []
+        },
+        {
+          "lang": "",
+          "width": 390,
+          "target": "#recommendations",
+          "passes": 16,
+          "incomplete": [
+            "color-contrast"
+          ],
+          "issues": []
+        },
+        {
+          "lang": "",
+          "width": 1440,
+          "target": "nav:has(.site-nav-row)",
+          "passes": 11,
+          "incomplete": [
+            "color-contrast"
+          ],
+          "issues": []
+        },
+        {
+          "lang": "",
+          "width": 1440,
+          "target": "#hero",
+          "passes": 12,
+          "incomplete": [
+            "color-contrast"
+          ],
+          "issues": []
+        },
+        {
+          "lang": "",
+          "width": 1440,
+          "target": "#recommendations",
+          "passes": 16,
+          "incomplete": [
+            "color-contrast"
+          ],
+          "issues": []
+        },
+        {
+          "lang": "es/",
+          "width": 320,
+          "target": "nav:has(.site-nav-row)",
+          "passes": 13,
+          "incomplete": [
+            "color-contrast"
+          ],
+          "issues": []
+        },
+        {
+          "lang": "es/",
+          "width": 320,
+          "target": "#hero",
+          "passes": 13,
+          "incomplete": [
+            "color-contrast"
+          ],
+          "issues": []
+        },
+        {
+          "lang": "es/",
+          "width": 320,
+          "target": "#recommendations",
+          "passes": 17,
+          "incomplete": [
+            "color-contrast"
+          ],
+          "issues": []
+        },
+        {
+          "lang": "es/",
+          "width": 390,
+          "target": "nav:has(.site-nav-row)",
+          "passes": 13,
+          "incomplete": [
+            "color-contrast"
+          ],
+          "issues": []
+        },
+        {
+          "lang": "es/",
+          "width": 390,
+          "target": "#hero",
+          "passes": 13,
+          "incomplete": [
+            "color-contrast"
+          ],
+          "issues": []
+        },
+        {
+          "lang": "es/",
+          "width": 390,
+          "target": "#recommendations",
+          "passes": 16,
+          "incomplete": [
+            "color-contrast"
+          ],
+          "issues": []
+        },
+        {
+          "lang": "es/",
+          "width": 1440,
+          "target": "nav:has(.site-nav-row)",
+          "passes": 11,
+          "incomplete": [
+            "color-contrast"
+          ],
+          "issues": []
+        },
+        {
+          "lang": "es/",
+          "width": 1440,
+          "target": "#hero",
+          "passes": 12,
+          "incomplete": [
+            "color-contrast"
+          ],
+          "issues": []
+        },
+        {
+          "lang": "es/",
+          "width": 1440,
+          "target": "#recommendations",
+          "passes": 16,
+          "incomplete": [
+            "color-contrast"
+          ],
+          "issues": []
+        },
+        {
+          "lang": "en/",
+          "width": 320,
+          "target": "nav:has(.site-nav-row)",
+          "passes": 13,
+          "incomplete": [
+            "color-contrast"
+          ],
+          "issues": []
+        },
+        {
+          "lang": "en/",
+          "width": 320,
+          "target": "#hero",
+          "passes": 13,
+          "incomplete": [
+            "color-contrast"
+          ],
+          "issues": []
+        },
+        {
+          "lang": "en/",
+          "width": 320,
+          "target": "#recommendations",
+          "passes": 17,
+          "incomplete": [
+            "color-contrast"
+          ],
+          "issues": []
+        },
+        {
+          "lang": "en/",
+          "width": 390,
+          "target": "nav:has(.site-nav-row)",
+          "passes": 13,
+          "incomplete": [
+            "color-contrast"
+          ],
+          "issues": []
+        },
+        {
+          "lang": "en/",
+          "width": 390,
+          "target": "#hero",
+          "passes": 13,
+          "incomplete": [
+            "color-contrast"
+          ],
+          "issues": []
+        },
+        {
+          "lang": "en/",
+          "width": 390,
+          "target": "#recommendations",
+          "passes": 16,
+          "incomplete": [
+            "color-contrast"
+          ],
+          "issues": []
+        },
+        {
+          "lang": "en/",
+          "width": 1440,
+          "target": "nav:has(.site-nav-row)",
+          "passes": 11,
+          "incomplete": [
+            "color-contrast"
+          ],
+          "issues": []
+        },
+        {
+          "lang": "en/",
+          "width": 1440,
+          "target": "#hero",
+          "passes": 12,
+          "incomplete": [
+            "color-contrast"
+          ],
+          "issues": []
+        },
+        {
+          "lang": "en/",
+          "width": 1440,
+          "target": "#recommendations",
+          "passes": 16,
+          "incomplete": [
+            "color-contrast"
+          ],
+          "issues": []
+        }
+      ],
+      "contrastPt": [
+        {
+          "width": 320,
+          "selector": ".nav-name",
+          "ratio": 18.93,
+          "color": "rgb(248, 250, 252)",
+          "size": "32px"
+        },
+        {
+          "width": 320,
+          "selector": "[data-ui=idioma] span:visible",
+          "ratio": 10.65,
+          "color": "rgb(26, 230, 206)",
+          "size": "24px"
+        },
+        {
+          "width": 320,
+          "selector": "#hero h1",
+          "ratio": 18.39,
+          "color": "rgb(240, 249, 255)",
+          "size": "86.4px"
+        },
+        {
+          "width": 320,
+          "selector": ".rec-card[data-center] h3",
+          "ratio": 17.33,
+          "color": "rgb(248, 250, 252)",
+          "size": "36px"
+        },
+        {
+          "width": 320,
+          "selector": ".rec-card[data-center] .rec-profile",
+          "ratio": 7.58,
+          "color": "rgb(98, 174, 239)",
+          "size": "28px"
+        },
+        {
+          "width": 390,
+          "selector": ".nav-name",
+          "ratio": 18.93,
+          "color": "rgb(248, 250, 252)",
+          "size": "16px"
+        },
+        {
+          "width": 390,
+          "selector": "[data-ui=idioma] span:visible",
+          "ratio": 10.65,
+          "color": "rgb(26, 230, 206)",
+          "size": "12px"
+        },
+        {
+          "width": 390,
+          "selector": "#hero h1",
+          "ratio": 18.46,
+          "color": "rgb(240, 249, 255)",
+          "size": "48px"
+        },
+        {
+          "width": 390,
+          "selector": ".rec-card[data-center] h3",
+          "ratio": 17.46,
+          "color": "rgb(248, 250, 252)",
+          "size": "18px"
+        },
+        {
+          "width": 390,
+          "selector": ".rec-card[data-center] .rec-profile",
+          "ratio": 7.51,
+          "color": "rgb(98, 174, 239)",
+          "size": "14px"
+        },
+        {
+          "width": 1440,
+          "selector": ".nav-name",
+          "ratio": 18.93,
+          "color": "rgb(248, 250, 252)",
+          "size": "20px"
+        },
+        {
+          "width": 1440,
+          "selector": "[data-ui=idioma] span:visible",
+          "ratio": 10.65,
+          "color": "rgb(26, 230, 206)",
+          "size": "12px"
+        },
+        {
+          "width": 1440,
+          "selector": "#hero h1",
+          "ratio": 18.47,
+          "color": "rgb(240, 249, 255)",
+          "size": "72px"
+        },
+        {
+          "width": 1440,
+          "selector": ".rec-card[data-center] h3",
+          "ratio": 17.47,
+          "color": "rgb(248, 250, 252)",
+          "size": "18px"
+        },
+        {
+          "width": 1440,
+          "selector": ".rec-card[data-center] .rec-profile",
+          "ratio": 7.51,
+          "color": "rgb(98, 174, 239)",
+          "size": "14px"
+        }
+      ]
+    },
+    "loginFromCardMs": {
+      "pt": 2199,
+      "en": 1067,
+      "es": 1219
+    },
+    "monitorLoginMs": {
+      "root": 769,
+      "login": 686
+    },
+    "before": {
+      "chrome": "159.0.8154.113",
+      "network": {
+        "latency": 80,
+        "downloadThroughput": 1400000,
+        "uploadThroughput": 600000
+      },
+      "cpu": 2,
+      "home": [
+        {
+          "sample": 1,
+          "cache": "cold",
+          "width": 390,
+          "ttfbMs": 94,
+          "lcpMs": 1392,
+          "cls": 0,
+          "loadMs": 925,
+          "bytes": 557848,
+          "overflow": 0
+        },
+        {
+          "sample": 1,
+          "cache": "warm",
+          "width": 390,
+          "ttfbMs": 81,
+          "lcpMs": 292,
+          "cls": 0,
+          "loadMs": 280,
+          "bytes": 300,
+          "overflow": 0
+        },
+        {
+          "sample": 2,
+          "cache": "cold",
+          "width": 390,
+          "ttfbMs": 94,
+          "lcpMs": 684,
+          "cls": 0,
+          "loadMs": 799,
+          "bytes": 557848,
+          "overflow": 0
+        },
+        {
+          "sample": 2,
+          "cache": "warm",
+          "width": 390,
+          "ttfbMs": 81,
+          "lcpMs": 248,
+          "cls": 0,
+          "loadMs": 240,
+          "bytes": 300,
+          "overflow": 0
+        },
+        {
+          "sample": 3,
+          "cache": "cold",
+          "width": 390,
+          "ttfbMs": 93,
+          "lcpMs": 676,
+          "cls": 0,
+          "loadMs": 784,
+          "bytes": 557848,
+          "overflow": 0
+        },
+        {
+          "sample": 3,
+          "cache": "warm",
+          "width": 390,
+          "ttfbMs": 81,
+          "lcpMs": 264,
+          "cls": 0,
+          "loadMs": 253,
+          "bytes": 300,
+          "overflow": 0
+        }
+      ],
+      "projects": [
+        {
+          "lang": "pt",
+          "width": 360,
+          "touchToCardMs": 937,
+          "count": 5,
+          "overflow": 0
+        },
+        {
+          "lang": "en",
+          "width": 360,
+          "touchToCardMs": 751,
+          "count": 5,
+          "overflow": 0
+        },
+        {
+          "lang": "es",
+          "width": 360,
+          "touchToCardMs": 844,
+          "count": 5,
+          "overflow": 0
+        }
+      ]
+    },
+    "after": {
+      "chrome": "159.0.8154.113",
+      "network": {
+        "latency": 80,
+        "downloadThroughput": 1400000,
+        "uploadThroughput": 600000
+      },
+      "cpu": 2,
+      "home": [
+        {
+          "sample": 1,
+          "cache": "cold",
+          "width": 390,
+          "ttfbMs": 177,
+          "lcpMs": 1568,
+          "cls": 0.0009,
+          "loadMs": 1746,
+          "bytes": 416365,
+          "overflow": 0
+        },
+        {
+          "sample": 1,
+          "cache": "warm",
+          "width": 390,
+          "ttfbMs": 81,
+          "lcpMs": 284,
+          "cls": 0,
+          "loadMs": 248,
+          "bytes": 62313,
+          "overflow": 0
+        },
+        {
+          "sample": 2,
+          "cache": "cold",
+          "width": 390,
+          "ttfbMs": 98,
+          "lcpMs": 676,
+          "cls": 0,
+          "loadMs": 804,
+          "bytes": 560285,
+          "overflow": 0
+        },
+        {
+          "sample": 2,
+          "cache": "warm",
+          "width": 390,
+          "ttfbMs": 82,
+          "lcpMs": 280,
+          "cls": 0,
+          "loadMs": 262,
+          "bytes": 300,
+          "overflow": 0
+        },
+        {
+          "sample": 3,
+          "cache": "cold",
+          "width": 390,
+          "ttfbMs": 91,
+          "lcpMs": 724,
+          "cls": 0,
+          "loadMs": 853,
+          "bytes": 560285,
+          "overflow": 0
+        },
+        {
+          "sample": 3,
+          "cache": "warm",
+          "width": 390,
+          "ttfbMs": 81,
+          "lcpMs": 288,
+          "cls": 0,
+          "loadMs": 264,
+          "bytes": 300,
+          "overflow": 0
+        }
+      ],
+      "projects": [
+        {
+          "lang": "pt",
+          "width": 360,
+          "touchToCardMs": 992,
+          "count": 5,
+          "overflow": 0
+        },
+        {
+          "lang": "en",
+          "width": 360,
+          "touchToCardMs": 709,
+          "count": 5,
+          "overflow": 0
+        },
+        {
+          "lang": "es",
+          "width": 360,
+          "touchToCardMs": 685,
+          "count": 5,
+          "overflow": 0
+        }
+      ]
+    }
+  },
+  "evasao": {
+    "revision": "863c768",
+    "previous": "92c9c5f",
+    "unchangedAggregateGroups": 16,
+    "scenarios": 24,
+    "widths": [
+      320,
+      360,
+      390,
+      768,
+      1024,
+      1440
+    ],
+    "fontPercent": [
+      100,
+      200
+    ],
+    "motion": [
+      "reduce",
+      "no-preference"
+    ],
+    "before": [
+      {
+        "i": 0,
+        "mode": "cold",
+        "ttfbMs": 426,
+        "lcpMs": 1680,
+        "loadMs": 1287,
+        "cls": 0.0079,
+        "bytes": 465553,
+        "overflow": 0,
+        "errors": 0
+      },
+      {
+        "i": 0,
+        "mode": "reload",
+        "ttfbMs": 82,
+        "lcpMs": 324,
+        "loadMs": 337,
+        "cls": 0,
+        "bytes": 300,
+        "overflow": 0,
+        "errors": 0
+      },
+      {
+        "i": 1,
+        "mode": "cold",
+        "ttfbMs": 94,
+        "lcpMs": 540,
+        "loadMs": 773,
+        "cls": 0,
+        "bytes": 465553,
+        "overflow": 0,
+        "errors": 0
+      },
+      {
+        "i": 1,
+        "mode": "reload",
+        "ttfbMs": 82,
+        "lcpMs": 284,
+        "loadMs": 277,
+        "cls": 0,
+        "bytes": 300,
+        "overflow": 0,
+        "errors": 0
+      },
+      {
+        "i": 2,
+        "mode": "cold",
+        "ttfbMs": 214,
+        "lcpMs": 604,
+        "loadMs": 817,
+        "cls": 0,
+        "bytes": 465553,
+        "overflow": 0,
+        "errors": 0
+      },
+      {
+        "i": 2,
+        "mode": "reload",
+        "ttfbMs": 81,
+        "lcpMs": 256,
+        "loadMs": 222,
+        "cls": 0,
+        "bytes": 300,
+        "overflow": 0,
+        "errors": 0
+      }
+    ],
+    "after": [
+      {
+        "i": 0,
+        "mode": "cold",
+        "ttfbMs": 817,
+        "lcpMs": 1688,
+        "loadMs": 1790,
+        "cls": 0.0001,
+        "bytes": 465691,
+        "overflow": 0,
+        "errors": 0
+      },
+      {
+        "i": 0,
+        "mode": "reload",
+        "ttfbMs": 81,
+        "lcpMs": 224,
+        "loadMs": 191,
+        "cls": 0,
+        "bytes": 300,
+        "overflow": 0,
+        "errors": 0
+      },
+      {
+        "i": 1,
+        "mode": "cold",
+        "ttfbMs": 92,
+        "lcpMs": 404,
+        "loadMs": 567,
+        "cls": 0,
+        "bytes": 465691,
+        "overflow": 0,
+        "errors": 0
+      },
+      {
+        "i": 1,
+        "mode": "reload",
+        "ttfbMs": 82,
+        "lcpMs": 204,
+        "loadMs": 191,
+        "cls": 0,
+        "bytes": 300,
+        "overflow": 0,
+        "errors": 0
+      },
+      {
+        "i": 2,
+        "mode": "cold",
+        "ttfbMs": 93,
+        "lcpMs": 404,
+        "loadMs": 625,
+        "cls": 0,
+        "bytes": 465691,
+        "overflow": 0,
+        "errors": 0
+      },
+      {
+        "i": 2,
+        "mode": "reload",
+        "ttfbMs": 81,
+        "lcpMs": 232,
+        "loadMs": 209,
+        "cls": 0,
+        "bytes": 300,
+        "overflow": 0,
+        "errors": 0
+      }
+    ]
+  }
+}
