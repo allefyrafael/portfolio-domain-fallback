@@ -14,11 +14,18 @@ disponibilidade do botão Google e rejeita o formulário de senha. Não aciona
 o botão. Isso não comprova que o login real funciona ou que os dados estão
 acessíveis. O teste do portfólio completo é executado no projeto de origem.
 
+No HabitaAI, o monitor usa toque emulado em 390 × 844 px e valores sintéticos.
+Confere a liberação imediata do botão após três entradas inválidas (localização
+vazia, zero e seis banheiros). Em seguida, corrige o formulário e confere a
+previsão local de R$ 539.940,00 para 100 m², dois quartos e dois banheiros em
+1st Phase JP Nagar. Uma revisão intencional do modelo requer revisar esse valor
+de referência. O teste bloqueia requisições de escrita.
+
 Para rodar localmente, use Node 24 e Google Chrome. Se necessário, indique o
 executável em `CHROME_PATH`. Primeiro, instale as dependências com `npm ci --ignore-scripts`.
 
-- `node --test scripts/focai-login.test.mjs` usa cenários locais sem acessar o site.
-- `node scripts/disponibilidade.mjs` verifica os sites públicos e o login renderizado.
+- `node --test scripts/focai-login.test.mjs scripts/habitaai.test.mjs` usa cenários locais sem acessar o site.
+- `node scripts/disponibilidade.mjs` verifica os sites públicos, a tela de login e a calculadora.
 - `node scripts/medir-publicacao.mjs` mede a página inicial e o toque em Projetos
   no Chrome com rede e CPU limitadas. O JSON vai para a saída padrão. As capturas
   dos cartões nos três idiomas ficam em `test-artifacts/`, fora do Git.

@@ -1,7 +1,8 @@
-// Sem credenciais, formulários, armazenamento de dados dos visitantes ou serviços de terceiros.
+// Somente páginas públicas e simulação local com valores sintéticos. Sem credenciais.
 import assert from 'node:assert/strict'
 import { setTimeout as wait } from 'node:timers/promises'
 import { appendFileSync } from 'node:fs'
+import { checkEstimate } from './habitaai.mjs'
 import { checkLogin, launchChrome } from './focai-login.mjs'
 
 const site = 'allefyrafael.codes'
@@ -48,30 +49,32 @@ async function verify([prefix, path, expected]) {
   return [url, 'Falha', '-', '-', 3]
 }
 
-async function verifyBrowser(browser, path) {
-  const url = 'https://focai.' + site + path
+async function verifyBrowser(browser, url, check, options = {}, columns = 1) {
   for (let attempt = 1; attempt <= 3; attempt++) {
-    const context = await browser.newContext({ locale: 'pt-BR', serviceWorkers: 'block' })
+    const context = await browser.newContext({ locale: 'pt-BR', serviceWorkers: 'block', ...options })
     try {
-      const elapsed = await checkLogin(await context.newPage(), url)
-      return [url, 'OK', elapsed, attempt]
+      const elapsed = await check(await context.newPage(), url)
+      return [url, 'OK', ...[elapsed].flat(), attempt]
     } catch {
       // Nunca imprimir mensagens do navegador ou o conteúdo lido.
-      console.warn('Login não confirmado em', url, 'tentativa', attempt)
+      console.warn('Falha de navegação em', url, 'tentativa', attempt)
     } finally {
       await context.close()
     }
     if (attempt < 3) await wait(5000 * attempt)
   }
   process.exitCode = 1
-  return [url, 'Falha', '-', 3]
+  return [url, 'Falha', ...Array(columns).fill('-'), 3]
 }
 
 const results = await Promise.all(pages.map(verify))
 const browser = await launchChrome()
-let rendered
+let rendered, estimate
 try {
-  rendered = await Promise.all(['/', '/login'].map(path => verifyBrowser(browser, path)))
+  rendered = await Promise.all(['/', '/login'].map(path => verifyBrowser(browser, 'https://focai.' + site + path, checkLogin)))
+  estimate = await verifyBrowser(browser, 'https://habitaai.' + site + '/tools/sip.html', checkEstimate, {
+    viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true,
+  }, 2)
 } finally {
   await browser.close()
 }
@@ -83,6 +86,10 @@ const report = [
   '| Entrada no Chrome | Login exibido | Tempo até o botão Google (ms) | Tentativa |',
   '| --- | --- | ---: | ---: |',
   ...rendered.map(row => '| ' + row.join(' | ') + ' |'),
+  '',
+  '| HabitaAI no Chrome | Validação e cálculo | Formulário pronto (ms) | Do toque ao resultado (ms) | Tentativa |',
+  '| --- | --- | ---: | ---: | ---: |',
+  '| ' + estimate.join(' | ') + ' |',
 ].join('\n') + '\n'
 console.log(report)
 if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY, report)

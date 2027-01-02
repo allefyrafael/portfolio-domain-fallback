@@ -17,5 +17,5 @@ jobs:
         with:
           node-version: 24
       - run: npm ci --ignore-scripts --no-audit --no-fund
-      - run: node --test scripts/focai-login.test.mjs
+      - run: node --test scripts/focai-login.test.mjs scripts/habitaai.test.mjs
       - run: node scripts/disponibilidade.mjs
