@@ -1,0 +1,474 @@
+{
+  "dateUtc": "2027-01-02",
+  "site": {
+    "url": "https://allefyrafael.codes/",
+    "previous": "318839f",
+    "revision": "e95f49aa3407fce9c70d0a2112bd71fdad9feb81",
+    "workflow": "53251416980",
+    "matchedFiles": {
+      "html": 23,
+      "js": 21,
+      "txt": 21,
+      "css": 3,
+      "xml": 1
+    }
+  },
+  "availability": {
+    "workflow": "53251497533",
+    "https": 15,
+    "attempt": 1,
+    "testsPassed": 17,
+    "googleButtonMs": {
+      "root": 980,
+      "login": 878
+    },
+    "habitaai": {
+      "width": 390,
+      "readyMs": 612,
+      "tapToResultMs": 148,
+      "invalidCases": [
+        "location",
+        "bathrooms=0",
+        "bathrooms=6"
+      ],
+      "priceBRL": 539940
+    }
+  },
+  "preview": {
+    "chrome": "159.0.8154.113",
+    "pages": 23,
+    "checks": 521,
+    "requests": 1047,
+    "aborted": 2,
+    "failures": [],
+    "scenarios": {
+      "abas": 4,
+      "cartoes": 12,
+      "midias": 5,
+      "leitura": 42,
+      "cena": 13,
+      "trajetoria": 48,
+      "tecnologias": 36,
+      "certificados": 39,
+      "html": 43,
+      "retorno": 18,
+      "estudos": 180,
+      "contato": 72
+    },
+    "links": [
+      {
+        "lang": "pt",
+        "width": 390,
+        "label": "Visualizar",
+        "googleMs": 2159,
+        "route": "/login",
+        "errors": []
+      },
+      {
+        "lang": "en/",
+        "width": 1280,
+        "label": "View",
+        "googleMs": 2287,
+        "route": "/login",
+        "errors": []
+      },
+      {
+        "lang": "es/",
+        "width": 360,
+        "label": "Ver",
+        "googleMs": 1631,
+        "route": "/login",
+        "errors": []
+      }
+    ],
+    "scene": [
+      "perda 1440 /es/ { arquivos3dSolicitados: 3, contextosTentados: 1 }",
+      "falha 1440 / { arquivos3dSolicitados: 3, contextosTentados: 0 }",
+      "semGL 1440 /en/ { arquivos3dSolicitados: 3, contextosTentados: 2 }",
+      "semGL 390 / { arquivos3dSolicitados: 3, contextosTentados: 2 }",
+      "baixo 768 / { arquivos3dSolicitados: 0, contextosTentados: 0 }",
+      "reduzido 1024 /es/ { arquivos3dSolicitados: 0, contextosTentados: 0 }",
+      "início 1440 / { arquivos3dSolicitados: 0, contextosTentados: 0, selecaoMs: 1321 }",
+      "início 390 / { arquivos3dSolicitados: 0, contextosTentados: 0, selecaoMs: 1218 }",
+      "direto 1440 /#portfolio-projetos { arquivos3dSolicitados: 0, contextosTentados: 0 }",
+      "sobre 1440 /en/ { arquivos3dSolicitados: 0, contextosTentados: 0, selecaoMs: 1220 }",
+      "sobre 390 /es/ { arquivos3dSolicitados: 0, contextosTentados: 0, selecaoMs: 1220 }",
+      "cancelar 1440 / { arquivos3dSolicitados: 0, contextosTentados: 0 }",
+      "atalho 360 / { arquivos3dSolicitados: 0, contextosTentados: 0, selecaoMs: 18 }"
+    ]
+  },
+  "production": {
+    "chrome": "159.0.8154.113",
+    "pages": 23,
+    "checks": 521,
+    "requests": 1042,
+    "aborted": 4,
+    "failures": [],
+    "scenarios": {
+      "abas": 4,
+      "cartoes": 12,
+      "midias": 5,
+      "leitura": 42,
+      "cena": 13,
+      "trajetoria": 48,
+      "tecnologias": 36,
+      "certificados": 39,
+      "html": 43,
+      "retorno": 18,
+      "estudos": 180,
+      "contato": 72
+    },
+    "links": [
+      {
+        "lang": "pt",
+        "width": 390,
+        "label": "Visualizar",
+        "googleMs": 3273,
+        "route": "/login",
+        "errors": []
+      },
+      {
+        "lang": "en/",
+        "width": 1280,
+        "label": "View",
+        "googleMs": 2011,
+        "route": "/login",
+        "errors": []
+      },
+      {
+        "lang": "es/",
+        "width": 360,
+        "label": "Ver",
+        "googleMs": 1600,
+        "route": "/login",
+        "errors": []
+      }
+    ],
+    "scene": [
+      "perda 1440 /es/ { arquivos3dSolicitados: 3, contextosTentados: 1 }",
+      "falha 1440 / { arquivos3dSolicitados: 3, contextosTentados: 0 }",
+      "semGL 1440 /en/ { arquivos3dSolicitados: 3, contextosTentados: 2 }",
+      "semGL 390 / { arquivos3dSolicitados: 3, contextosTentados: 2 }",
+      "baixo 768 / { arquivos3dSolicitados: 0, contextosTentados: 0 }",
+      "reduzido 1024 /es/ { arquivos3dSolicitados: 0, contextosTentados: 0 }",
+      "início 1440 / { arquivos3dSolicitados: 0, contextosTentados: 0, selecaoMs: 1237 }",
+      "início 390 / { arquivos3dSolicitados: 0, contextosTentados: 0, selecaoMs: 1220 }",
+      "direto 1440 /#portfolio-projetos { arquivos3dSolicitados: 0, contextosTentados: 0 }",
+      "sobre 1440 /en/ { arquivos3dSolicitados: 0, contextosTentados: 0, selecaoMs: 1222 }",
+      "sobre 390 /es/ { arquivos3dSolicitados: 0, contextosTentados: 0, selecaoMs: 1221 }",
+      "cancelar 1440 / { arquivos3dSolicitados: 0, contextosTentados: 0 }",
+      "atalho 360 / { arquivos3dSolicitados: 0, contextosTentados: 0, selecaoMs: 16 }"
+    ]
+  },
+  "brave": {
+    "version": "159.1.101.68",
+    "previewReturns": 18,
+    "productionReturns": 18
+  },
+  "notes": [
+    "Primeira execução simultânea da prévia com ChunkLoadError durante o cancelamento. Suíte completa em isolamento e seis repetições do cancelamento passaram.",
+    "Os tempos de abertura da janela do FocAI incluem a navegação até o botão Google. Nenhuma autenticação foi feita."
+  ],
+  "lab": {
+    "previous": {
+      "chrome": "159.0.8154.113",
+      "network": {
+        "latency": 80,
+        "downloadThroughput": 1400000,
+        "uploadThroughput": 600000
+      },
+      "cpu": 2,
+      "home": [
+        {
+          "sample": 1,
+          "cache": "cold",
+          "width": 390,
+          "ttfbMs": 305,
+          "lcpMs": 1788,
+          "cls": 0.0009,
+          "loadMs": 1961,
+          "bytes": 410796,
+          "overflow": 0
+        },
+        {
+          "sample": 1,
+          "cache": "warm",
+          "width": 390,
+          "ttfbMs": 82,
+          "lcpMs": 300,
+          "cls": 0,
+          "loadMs": 285,
+          "bytes": 300,
+          "overflow": 0
+        },
+        {
+          "sample": 2,
+          "cache": "cold",
+          "width": 390,
+          "ttfbMs": 93,
+          "lcpMs": 712,
+          "cls": 0,
+          "loadMs": 832,
+          "bytes": 410796,
+          "overflow": 0
+        },
+        {
+          "sample": 2,
+          "cache": "warm",
+          "width": 390,
+          "ttfbMs": 81,
+          "lcpMs": 292,
+          "cls": 0,
+          "loadMs": 283,
+          "bytes": 300,
+          "overflow": 0
+        },
+        {
+          "sample": 3,
+          "cache": "cold",
+          "width": 390,
+          "ttfbMs": 96,
+          "lcpMs": 728,
+          "cls": 0,
+          "loadMs": 845,
+          "bytes": 410796,
+          "overflow": 0
+        },
+        {
+          "sample": 3,
+          "cache": "warm",
+          "width": 390,
+          "ttfbMs": 81,
+          "lcpMs": 288,
+          "cls": 0,
+          "loadMs": 277,
+          "bytes": 300,
+          "overflow": 0
+        }
+      ],
+      "projects": [
+        {
+          "lang": "pt",
+          "width": 360,
+          "touchToCardMs": 433,
+          "count": 5,
+          "overflow": 0
+        },
+        {
+          "lang": "en",
+          "width": 360,
+          "touchToCardMs": 261,
+          "count": 5,
+          "overflow": 0
+        },
+        {
+          "lang": "es",
+          "width": 360,
+          "touchToCardMs": 260,
+          "count": 5,
+          "overflow": 0
+        }
+      ]
+    },
+    "preview": {
+      "chrome": "159.0.8154.113",
+      "network": {
+        "latency": 80,
+        "downloadThroughput": 1400000,
+        "uploadThroughput": 600000
+      },
+      "cpu": 2,
+      "home": [
+        {
+          "sample": 1,
+          "cache": "cold",
+          "width": 390,
+          "ttfbMs": 82,
+          "lcpMs": 1484,
+          "cls": 0.0009,
+          "loadMs": 1043,
+          "bytes": 1276301,
+          "overflow": 0
+        },
+        {
+          "sample": 1,
+          "cache": "warm",
+          "width": 390,
+          "ttfbMs": 81,
+          "lcpMs": 304,
+          "cls": 0,
+          "loadMs": 299,
+          "bytes": 300,
+          "overflow": 0
+        },
+        {
+          "sample": 2,
+          "cache": "cold",
+          "width": 390,
+          "ttfbMs": 81,
+          "lcpMs": 748,
+          "cls": 0.0009,
+          "loadMs": 1125,
+          "bytes": 1276301,
+          "overflow": 0
+        },
+        {
+          "sample": 2,
+          "cache": "warm",
+          "width": 390,
+          "ttfbMs": 81,
+          "lcpMs": 272,
+          "cls": 0,
+          "loadMs": 256,
+          "bytes": 300,
+          "overflow": 0
+        },
+        {
+          "sample": 3,
+          "cache": "cold",
+          "width": 390,
+          "ttfbMs": 81,
+          "lcpMs": 772,
+          "cls": 0.0009,
+          "loadMs": 1045,
+          "bytes": 1276301,
+          "overflow": 0
+        },
+        {
+          "sample": 3,
+          "cache": "warm",
+          "width": 390,
+          "ttfbMs": 81,
+          "lcpMs": 288,
+          "cls": 0,
+          "loadMs": 257,
+          "bytes": 300,
+          "overflow": 0
+        }
+      ],
+      "projects": [
+        {
+          "lang": "pt",
+          "width": 360,
+          "touchToCardMs": 305,
+          "count": 5,
+          "overflow": 0
+        },
+        {
+          "lang": "en",
+          "width": 360,
+          "touchToCardMs": 338,
+          "count": 5,
+          "overflow": 0
+        },
+        {
+          "lang": "es",
+          "width": 360,
+          "touchToCardMs": 257,
+          "count": 5,
+          "overflow": 0
+        }
+      ]
+    },
+    "production": {
+      "chrome": "159.0.8154.113",
+      "network": {
+        "latency": 80,
+        "downloadThroughput": 1400000,
+        "uploadThroughput": 600000
+      },
+      "cpu": 2,
+      "home": [
+        {
+          "sample": 1,
+          "cache": "cold",
+          "width": 390,
+          "ttfbMs": 214,
+          "lcpMs": 1556,
+          "cls": 0.0009,
+          "loadMs": 967,
+          "bytes": 411912,
+          "overflow": 0
+        },
+        {
+          "sample": 1,
+          "cache": "warm",
+          "width": 390,
+          "ttfbMs": 81,
+          "lcpMs": 288,
+          "cls": 0,
+          "loadMs": 277,
+          "bytes": 300,
+          "overflow": 0
+        },
+        {
+          "sample": 2,
+          "cache": "cold",
+          "width": 390,
+          "ttfbMs": 92,
+          "lcpMs": 692,
+          "cls": 0,
+          "loadMs": 819,
+          "bytes": 411912,
+          "overflow": 0
+        },
+        {
+          "sample": 2,
+          "cache": "warm",
+          "width": 390,
+          "ttfbMs": 81,
+          "lcpMs": 284,
+          "cls": 0,
+          "loadMs": 275,
+          "bytes": 300,
+          "overflow": 0
+        },
+        {
+          "sample": 3,
+          "cache": "cold",
+          "width": 390,
+          "ttfbMs": 93,
+          "lcpMs": 736,
+          "cls": 0.0009,
+          "loadMs": 865,
+          "bytes": 411912,
+          "overflow": 0
+        },
+        {
+          "sample": 3,
+          "cache": "warm",
+          "width": 390,
+          "ttfbMs": 81,
+          "lcpMs": 280,
+          "cls": 0,
+          "loadMs": 261,
+          "bytes": 300,
+          "overflow": 0
+        }
+      ],
+      "projects": [
+        {
+          "lang": "pt",
+          "width": 360,
+          "touchToCardMs": 397,
+          "count": 5,
+          "overflow": 0
+        },
+        {
+          "lang": "en",
+          "width": 360,
+          "touchToCardMs": 276,
+          "count": 5,
+          "overflow": 0
+        },
+        {
+          "lang": "es",
+          "width": 360,
+          "touchToCardMs": 262,
+          "count": 5,
+          "overflow": 0
+        }
+      ]
+    }
+  }
+}
