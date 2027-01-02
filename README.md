@@ -24,6 +24,8 @@ executável em `CHROME_PATH`. Primeiro, instale as dependências com `npm ci --i
   dos cartões nos três idiomas ficam em `test-artifacts/`, fora do Git.
   Para testar uma prévia, acrescente a origem local, por exemplo `http://127.0.0.1:4173/`.
 
+[Trajetória, tecnologias e certificados em 02/01/2027](./verificacoes/2027-01-02-trajetoria.md)
+
 [Menu, recomendações e gráficos de evasão em 30/12/2026](./verificacoes/2026-12-30-leitura.md)
 
 [Leitura dos cartões e vídeos sob demanda em 29/12/2026](./verificacoes/2026-12-29-cartoes.md)

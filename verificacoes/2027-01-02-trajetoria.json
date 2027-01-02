@@ -1,0 +1,248 @@
+{
+  "utc": "2027-01-02",
+  "site": "318839f95d886a8c1b3d5a0fe6f0a386c2171b45",
+  "deployment": 53238694024,
+  "filesMatched": {
+    "html": 23,
+    "txt": 21,
+    "js": 20,
+    "css": 1
+  },
+  "monitor": {
+    "run": 53238794221,
+    "https": 15,
+    "tests": 13,
+    "focaiGoogleMs": {
+      "root": 892,
+      "login": 795
+    },
+    "authenticated": false
+  },
+  "preview": {
+    "chrome": "159.0.8154.113",
+    "pages": 23,
+    "checks": 521,
+    "requests": 976,
+    "aborted": 2,
+    "failures": [],
+    "scenarios": {
+      "abas": 4,
+      "cartoes": 12,
+      "midias": 5,
+      "leitura": 42,
+      "cena": 13,
+      "trajetoria": 48,
+      "tecnologias": 36,
+      "certificados": 39
+    },
+    "links": [
+      {
+        "lang": "pt",
+        "width": 390,
+        "label": "Visualizar",
+        "googleMs": 3594,
+        "route": "/login",
+        "errors": []
+      },
+      {
+        "lang": "en/",
+        "width": 1280,
+        "label": "View",
+        "googleMs": 2354,
+        "route": "/login",
+        "errors": []
+      },
+      {
+        "lang": "es/",
+        "width": 360,
+        "label": "Ver",
+        "googleMs": 1656,
+        "route": "/login",
+        "errors": []
+      }
+    ],
+    "scene": [
+      "perda 1440 /es/ { arquivos3dSolicitados: 3, contextosTentados: 1 }",
+      "falha 1440 / { arquivos3dSolicitados: 3, contextosTentados: 0 }",
+      "semGL 1440 /en/ { arquivos3dSolicitados: 3, contextosTentados: 2 }",
+      "semGL 390 / { arquivos3dSolicitados: 3, contextosTentados: 2 }",
+      "baixo 768 / { arquivos3dSolicitados: 0, contextosTentados: 0 }",
+      "reduzido 1024 /es/ { arquivos3dSolicitados: 0, contextosTentados: 0 }",
+      "início 1440 / { arquivos3dSolicitados: 0, contextosTentados: 0, selecaoMs: 1272 }",
+      "início 390 / { arquivos3dSolicitados: 0, contextosTentados: 0, selecaoMs: 1220 }",
+      "direto 1440 /#portfolio-projetos { arquivos3dSolicitados: 0, contextosTentados: 0 }",
+      "sobre 1440 /en/ { arquivos3dSolicitados: 0, contextosTentados: 0, selecaoMs: 1327 }",
+      "sobre 390 /es/ { arquivos3dSolicitados: 0, contextosTentados: 0, selecaoMs: 1239 }",
+      "cancelar 1440 / { arquivos3dSolicitados: 0, contextosTentados: 0 }",
+      "atalho 360 / { arquivos3dSolicitados: 0, contextosTentados: 0, selecaoMs: 23 }"
+    ]
+  },
+  "production": {
+    "chrome": "159.0.8154.113",
+    "pages": 23,
+    "checks": 521,
+    "requests": 971,
+    "aborted": 7,
+    "failures": [],
+    "scenarios": {
+      "abas": 4,
+      "cartoes": 12,
+      "midias": 5,
+      "leitura": 42,
+      "cena": 13,
+      "trajetoria": 48,
+      "tecnologias": 36,
+      "certificados": 39
+    },
+    "links": [
+      {
+        "lang": "pt",
+        "width": 390,
+        "label": "Visualizar",
+        "googleMs": 3097,
+        "route": "/login",
+        "errors": []
+      },
+      {
+        "lang": "en/",
+        "width": 1280,
+        "label": "View",
+        "googleMs": 2313,
+        "route": "/login",
+        "errors": []
+      },
+      {
+        "lang": "es/",
+        "width": 360,
+        "label": "Ver",
+        "googleMs": 1946,
+        "route": "/login",
+        "errors": []
+      }
+    ],
+    "scene": [
+      "perda 1440 /es/ { arquivos3dSolicitados: 3, contextosTentados: 1 }",
+      "falha 1440 / { arquivos3dSolicitados: 3, contextosTentados: 0 }",
+      "semGL 1440 /en/ { arquivos3dSolicitados: 3, contextosTentados: 2 }",
+      "semGL 390 / { arquivos3dSolicitados: 3, contextosTentados: 2 }",
+      "baixo 768 / { arquivos3dSolicitados: 0, contextosTentados: 0 }",
+      "reduzido 1024 /es/ { arquivos3dSolicitados: 0, contextosTentados: 0 }",
+      "início 1440 / { arquivos3dSolicitados: 0, contextosTentados: 0, selecaoMs: 1267 }",
+      "início 390 / { arquivos3dSolicitados: 0, contextosTentados: 0, selecaoMs: 1274 }",
+      "direto 1440 /#portfolio-projetos { arquivos3dSolicitados: 0, contextosTentados: 0 }",
+      "sobre 1440 /en/ { arquivos3dSolicitados: 0, contextosTentados: 0, selecaoMs: 1411 }",
+      "sobre 390 /es/ { arquivos3dSolicitados: 0, contextosTentados: 0, selecaoMs: 1214 }",
+      "cancelar 1440 / { arquivos3dSolicitados: 0, contextosTentados: 0 }",
+      "atalho 360 / { arquivos3dSolicitados: 0, contextosTentados: 0, selecaoMs: 27 }"
+    ]
+  },
+  "rechecks": {
+    "matrixTechnologySecondRun": true,
+    "es768to1024": {
+      "loops": 5,
+      "drawingsPerLoop": 18,
+      "errors": 0
+    },
+    "previewWebGLSequentialRetry": true
+  },
+  "performance": {
+    "chrome": "159.0.8154.113",
+    "network": {
+      "latency": 80,
+      "downloadThroughput": 1400000,
+      "uploadThroughput": 600000
+    },
+    "cpu": 2,
+    "home": [
+      {
+        "sample": 1,
+        "cache": "cold",
+        "width": 390,
+        "ttfbMs": 290,
+        "lcpMs": 1792,
+        "cls": 0.0009,
+        "loadMs": 2153,
+        "bytes": 410796,
+        "overflow": 0
+      },
+      {
+        "sample": 1,
+        "cache": "warm",
+        "width": 390,
+        "ttfbMs": 83,
+        "lcpMs": 340,
+        "cls": 0,
+        "loadMs": 605,
+        "bytes": 300,
+        "overflow": 0
+      },
+      {
+        "sample": 2,
+        "cache": "cold",
+        "width": 390,
+        "ttfbMs": 94,
+        "lcpMs": 716,
+        "cls": 0.0009,
+        "loadMs": 1793,
+        "bytes": 410796,
+        "overflow": 0
+      },
+      {
+        "sample": 2,
+        "cache": "warm",
+        "width": 390,
+        "ttfbMs": 83,
+        "lcpMs": 356,
+        "cls": 0,
+        "loadMs": 686,
+        "bytes": 300,
+        "overflow": 0
+      },
+      {
+        "sample": 3,
+        "cache": "cold",
+        "width": 390,
+        "ttfbMs": 96,
+        "lcpMs": 872,
+        "cls": 0.0009,
+        "loadMs": 1969,
+        "bytes": 410796,
+        "overflow": 0
+      },
+      {
+        "sample": 3,
+        "cache": "warm",
+        "width": 390,
+        "ttfbMs": 82,
+        "lcpMs": 352,
+        "cls": 0,
+        "loadMs": 637,
+        "bytes": 300,
+        "overflow": 0
+      }
+    ],
+    "projects": [
+      {
+        "lang": "pt",
+        "width": 360,
+        "touchToCardMs": 569,
+        "count": 5,
+        "overflow": 0
+      },
+      {
+        "lang": "en",
+        "width": 360,
+        "touchToCardMs": 521,
+        "count": 5,
+        "overflow": 0
+      },
+      {
+        "lang": "es",
+        "width": 360,
+        "touchToCardMs": 485,
+        "count": 5,
+        "overflow": 0
+      }
+    ]
+  }
+}
