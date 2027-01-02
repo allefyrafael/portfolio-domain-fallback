@@ -1,170 +1,191 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 <url>
-<loc>https://allefyrafael.codes</loc>
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://allefyrafael.codes" />
-<xhtml:link rel="alternate" hreflang="en" href="https://allefyrafael.codes/en" />
-<xhtml:link rel="alternate" hreflang="es" href="https://allefyrafael.codes/es" />
+<loc>https://allefyrafael.codes/</loc>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://allefyrafael.codes/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://allefyrafael.codes/en/" />
+<xhtml:link rel="alternate" hreflang="es" href="https://allefyrafael.codes/es/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://allefyrafael.codes/" />
 <changefreq>weekly</changefreq>
 <priority>1</priority>
 </url>
 <url>
-<loc>https://allefyrafael.codes/en</loc>
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://allefyrafael.codes" />
-<xhtml:link rel="alternate" hreflang="en" href="https://allefyrafael.codes/en" />
-<xhtml:link rel="alternate" hreflang="es" href="https://allefyrafael.codes/es" />
+<loc>https://allefyrafael.codes/en/</loc>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://allefyrafael.codes/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://allefyrafael.codes/en/" />
+<xhtml:link rel="alternate" hreflang="es" href="https://allefyrafael.codes/es/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://allefyrafael.codes/" />
 <changefreq>weekly</changefreq>
 <priority>1</priority>
 </url>
 <url>
-<loc>https://allefyrafael.codes/es</loc>
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://allefyrafael.codes" />
-<xhtml:link rel="alternate" hreflang="en" href="https://allefyrafael.codes/en" />
-<xhtml:link rel="alternate" hreflang="es" href="https://allefyrafael.codes/es" />
+<loc>https://allefyrafael.codes/es/</loc>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://allefyrafael.codes/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://allefyrafael.codes/en/" />
+<xhtml:link rel="alternate" hreflang="es" href="https://allefyrafael.codes/es/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://allefyrafael.codes/" />
 <changefreq>weekly</changefreq>
 <priority>1</priority>
 </url>
 <url>
-<loc>https://allefyrafael.codes/privacidade</loc>
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://allefyrafael.codes/privacidade" />
-<xhtml:link rel="alternate" hreflang="en" href="https://allefyrafael.codes/en/privacidade" />
-<xhtml:link rel="alternate" hreflang="es" href="https://allefyrafael.codes/es/privacidade" />
+<loc>https://allefyrafael.codes/privacidade/</loc>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://allefyrafael.codes/privacidade/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://allefyrafael.codes/en/privacidade/" />
+<xhtml:link rel="alternate" hreflang="es" href="https://allefyrafael.codes/es/privacidade/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://allefyrafael.codes/privacidade/" />
 <changefreq>monthly</changefreq>
 <priority>0.2</priority>
 </url>
 <url>
-<loc>https://allefyrafael.codes/en/privacidade</loc>
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://allefyrafael.codes/privacidade" />
-<xhtml:link rel="alternate" hreflang="en" href="https://allefyrafael.codes/en/privacidade" />
-<xhtml:link rel="alternate" hreflang="es" href="https://allefyrafael.codes/es/privacidade" />
+<loc>https://allefyrafael.codes/en/privacidade/</loc>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://allefyrafael.codes/privacidade/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://allefyrafael.codes/en/privacidade/" />
+<xhtml:link rel="alternate" hreflang="es" href="https://allefyrafael.codes/es/privacidade/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://allefyrafael.codes/privacidade/" />
 <changefreq>monthly</changefreq>
 <priority>0.2</priority>
 </url>
 <url>
-<loc>https://allefyrafael.codes/es/privacidade</loc>
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://allefyrafael.codes/privacidade" />
-<xhtml:link rel="alternate" hreflang="en" href="https://allefyrafael.codes/en/privacidade" />
-<xhtml:link rel="alternate" hreflang="es" href="https://allefyrafael.codes/es/privacidade" />
+<loc>https://allefyrafael.codes/es/privacidade/</loc>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://allefyrafael.codes/privacidade/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://allefyrafael.codes/en/privacidade/" />
+<xhtml:link rel="alternate" hreflang="es" href="https://allefyrafael.codes/es/privacidade/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://allefyrafael.codes/privacidade/" />
 <changefreq>monthly</changefreq>
 <priority>0.2</priority>
 </url>
 <url>
-<loc>https://allefyrafael.codes/casos/evasao</loc>
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://allefyrafael.codes/casos/evasao" />
-<xhtml:link rel="alternate" hreflang="en" href="https://allefyrafael.codes/en/casos/evasao" />
-<xhtml:link rel="alternate" hreflang="es" href="https://allefyrafael.codes/es/casos/evasao" />
+<loc>https://allefyrafael.codes/casos/evasao/</loc>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://allefyrafael.codes/casos/evasao/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://allefyrafael.codes/en/casos/evasao/" />
+<xhtml:link rel="alternate" hreflang="es" href="https://allefyrafael.codes/es/casos/evasao/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://allefyrafael.codes/casos/evasao/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
-<loc>https://allefyrafael.codes/en/casos/evasao</loc>
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://allefyrafael.codes/casos/evasao" />
-<xhtml:link rel="alternate" hreflang="en" href="https://allefyrafael.codes/en/casos/evasao" />
-<xhtml:link rel="alternate" hreflang="es" href="https://allefyrafael.codes/es/casos/evasao" />
+<loc>https://allefyrafael.codes/en/casos/evasao/</loc>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://allefyrafael.codes/casos/evasao/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://allefyrafael.codes/en/casos/evasao/" />
+<xhtml:link rel="alternate" hreflang="es" href="https://allefyrafael.codes/es/casos/evasao/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://allefyrafael.codes/casos/evasao/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
-<loc>https://allefyrafael.codes/es/casos/evasao</loc>
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://allefyrafael.codes/casos/evasao" />
-<xhtml:link rel="alternate" hreflang="en" href="https://allefyrafael.codes/en/casos/evasao" />
-<xhtml:link rel="alternate" hreflang="es" href="https://allefyrafael.codes/es/casos/evasao" />
+<loc>https://allefyrafael.codes/es/casos/evasao/</loc>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://allefyrafael.codes/casos/evasao/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://allefyrafael.codes/en/casos/evasao/" />
+<xhtml:link rel="alternate" hreflang="es" href="https://allefyrafael.codes/es/casos/evasao/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://allefyrafael.codes/casos/evasao/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
-<loc>https://allefyrafael.codes/casos/duelo-de-gestos</loc>
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://allefyrafael.codes/casos/duelo-de-gestos" />
-<xhtml:link rel="alternate" hreflang="en" href="https://allefyrafael.codes/en/casos/duelo-de-gestos" />
-<xhtml:link rel="alternate" hreflang="es" href="https://allefyrafael.codes/es/casos/duelo-de-gestos" />
+<loc>https://allefyrafael.codes/casos/duelo-de-gestos/</loc>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://allefyrafael.codes/casos/duelo-de-gestos/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://allefyrafael.codes/en/casos/duelo-de-gestos/" />
+<xhtml:link rel="alternate" hreflang="es" href="https://allefyrafael.codes/es/casos/duelo-de-gestos/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://allefyrafael.codes/casos/duelo-de-gestos/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
-<loc>https://allefyrafael.codes/en/casos/duelo-de-gestos</loc>
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://allefyrafael.codes/casos/duelo-de-gestos" />
-<xhtml:link rel="alternate" hreflang="en" href="https://allefyrafael.codes/en/casos/duelo-de-gestos" />
-<xhtml:link rel="alternate" hreflang="es" href="https://allefyrafael.codes/es/casos/duelo-de-gestos" />
+<loc>https://allefyrafael.codes/en/casos/duelo-de-gestos/</loc>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://allefyrafael.codes/casos/duelo-de-gestos/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://allefyrafael.codes/en/casos/duelo-de-gestos/" />
+<xhtml:link rel="alternate" hreflang="es" href="https://allefyrafael.codes/es/casos/duelo-de-gestos/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://allefyrafael.codes/casos/duelo-de-gestos/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
-<loc>https://allefyrafael.codes/es/casos/duelo-de-gestos</loc>
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://allefyrafael.codes/casos/duelo-de-gestos" />
-<xhtml:link rel="alternate" hreflang="en" href="https://allefyrafael.codes/en/casos/duelo-de-gestos" />
-<xhtml:link rel="alternate" hreflang="es" href="https://allefyrafael.codes/es/casos/duelo-de-gestos" />
+<loc>https://allefyrafael.codes/es/casos/duelo-de-gestos/</loc>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://allefyrafael.codes/casos/duelo-de-gestos/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://allefyrafael.codes/en/casos/duelo-de-gestos/" />
+<xhtml:link rel="alternate" hreflang="es" href="https://allefyrafael.codes/es/casos/duelo-de-gestos/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://allefyrafael.codes/casos/duelo-de-gestos/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
-<loc>https://allefyrafael.codes/casos/habitaai</loc>
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://allefyrafael.codes/casos/habitaai" />
-<xhtml:link rel="alternate" hreflang="en" href="https://allefyrafael.codes/en/casos/habitaai" />
-<xhtml:link rel="alternate" hreflang="es" href="https://allefyrafael.codes/es/casos/habitaai" />
+<loc>https://allefyrafael.codes/casos/habitaai/</loc>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://allefyrafael.codes/casos/habitaai/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://allefyrafael.codes/en/casos/habitaai/" />
+<xhtml:link rel="alternate" hreflang="es" href="https://allefyrafael.codes/es/casos/habitaai/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://allefyrafael.codes/casos/habitaai/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
-<loc>https://allefyrafael.codes/en/casos/habitaai</loc>
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://allefyrafael.codes/casos/habitaai" />
-<xhtml:link rel="alternate" hreflang="en" href="https://allefyrafael.codes/en/casos/habitaai" />
-<xhtml:link rel="alternate" hreflang="es" href="https://allefyrafael.codes/es/casos/habitaai" />
+<loc>https://allefyrafael.codes/en/casos/habitaai/</loc>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://allefyrafael.codes/casos/habitaai/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://allefyrafael.codes/en/casos/habitaai/" />
+<xhtml:link rel="alternate" hreflang="es" href="https://allefyrafael.codes/es/casos/habitaai/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://allefyrafael.codes/casos/habitaai/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
-<loc>https://allefyrafael.codes/es/casos/habitaai</loc>
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://allefyrafael.codes/casos/habitaai" />
-<xhtml:link rel="alternate" hreflang="en" href="https://allefyrafael.codes/en/casos/habitaai" />
-<xhtml:link rel="alternate" hreflang="es" href="https://allefyrafael.codes/es/casos/habitaai" />
+<loc>https://allefyrafael.codes/es/casos/habitaai/</loc>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://allefyrafael.codes/casos/habitaai/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://allefyrafael.codes/en/casos/habitaai/" />
+<xhtml:link rel="alternate" hreflang="es" href="https://allefyrafael.codes/es/casos/habitaai/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://allefyrafael.codes/casos/habitaai/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
-<loc>https://allefyrafael.codes/casos/moda-em-dados</loc>
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://allefyrafael.codes/casos/moda-em-dados" />
-<xhtml:link rel="alternate" hreflang="en" href="https://allefyrafael.codes/en/casos/moda-em-dados" />
-<xhtml:link rel="alternate" hreflang="es" href="https://allefyrafael.codes/es/casos/moda-em-dados" />
+<loc>https://allefyrafael.codes/casos/moda-em-dados/</loc>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://allefyrafael.codes/casos/moda-em-dados/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://allefyrafael.codes/en/casos/moda-em-dados/" />
+<xhtml:link rel="alternate" hreflang="es" href="https://allefyrafael.codes/es/casos/moda-em-dados/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://allefyrafael.codes/casos/moda-em-dados/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
-<loc>https://allefyrafael.codes/en/casos/moda-em-dados</loc>
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://allefyrafael.codes/casos/moda-em-dados" />
-<xhtml:link rel="alternate" hreflang="en" href="https://allefyrafael.codes/en/casos/moda-em-dados" />
-<xhtml:link rel="alternate" hreflang="es" href="https://allefyrafael.codes/es/casos/moda-em-dados" />
+<loc>https://allefyrafael.codes/en/casos/moda-em-dados/</loc>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://allefyrafael.codes/casos/moda-em-dados/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://allefyrafael.codes/en/casos/moda-em-dados/" />
+<xhtml:link rel="alternate" hreflang="es" href="https://allefyrafael.codes/es/casos/moda-em-dados/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://allefyrafael.codes/casos/moda-em-dados/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
-<loc>https://allefyrafael.codes/es/casos/moda-em-dados</loc>
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://allefyrafael.codes/casos/moda-em-dados" />
-<xhtml:link rel="alternate" hreflang="en" href="https://allefyrafael.codes/en/casos/moda-em-dados" />
-<xhtml:link rel="alternate" hreflang="es" href="https://allefyrafael.codes/es/casos/moda-em-dados" />
+<loc>https://allefyrafael.codes/es/casos/moda-em-dados/</loc>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://allefyrafael.codes/casos/moda-em-dados/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://allefyrafael.codes/en/casos/moda-em-dados/" />
+<xhtml:link rel="alternate" hreflang="es" href="https://allefyrafael.codes/es/casos/moda-em-dados/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://allefyrafael.codes/casos/moda-em-dados/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
-<loc>https://allefyrafael.codes/casos/focai</loc>
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://allefyrafael.codes/casos/focai" />
-<xhtml:link rel="alternate" hreflang="en" href="https://allefyrafael.codes/en/casos/focai" />
-<xhtml:link rel="alternate" hreflang="es" href="https://allefyrafael.codes/es/casos/focai" />
+<loc>https://allefyrafael.codes/casos/focai/</loc>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://allefyrafael.codes/casos/focai/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://allefyrafael.codes/en/casos/focai/" />
+<xhtml:link rel="alternate" hreflang="es" href="https://allefyrafael.codes/es/casos/focai/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://allefyrafael.codes/casos/focai/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
-<loc>https://allefyrafael.codes/en/casos/focai</loc>
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://allefyrafael.codes/casos/focai" />
-<xhtml:link rel="alternate" hreflang="en" href="https://allefyrafael.codes/en/casos/focai" />
-<xhtml:link rel="alternate" hreflang="es" href="https://allefyrafael.codes/es/casos/focai" />
+<loc>https://allefyrafael.codes/en/casos/focai/</loc>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://allefyrafael.codes/casos/focai/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://allefyrafael.codes/en/casos/focai/" />
+<xhtml:link rel="alternate" hreflang="es" href="https://allefyrafael.codes/es/casos/focai/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://allefyrafael.codes/casos/focai/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
 <url>
-<loc>https://allefyrafael.codes/es/casos/focai</loc>
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://allefyrafael.codes/casos/focai" />
-<xhtml:link rel="alternate" hreflang="en" href="https://allefyrafael.codes/en/casos/focai" />
-<xhtml:link rel="alternate" hreflang="es" href="https://allefyrafael.codes/es/casos/focai" />
+<loc>https://allefyrafael.codes/es/casos/focai/</loc>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://allefyrafael.codes/casos/focai/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://allefyrafael.codes/en/casos/focai/" />
+<xhtml:link rel="alternate" hreflang="es" href="https://allefyrafael.codes/es/casos/focai/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://allefyrafael.codes/casos/focai/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
